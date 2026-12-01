@@ -1,0 +1,5 @@
+.root { -fx-font-family: "SansSerif"; -fx-font-size: 13px; -fx-background-color: #f4f6f4; }
+.heading { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #16493c; }
+.button { -fx-background-color: #245946; -fx-text-fill: white; -fx-padding: 7 14; }
+.button:hover { -fx-background-color: #32725b; }
+.menu-bar, .table-view { -fx-background-color: white; }
